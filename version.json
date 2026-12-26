@@ -1,6 +1,6 @@
 {
-  "versionCode": 260,
-  "versionName": "2.6.0-test",
-  "apkUrl": "https://github.com/Kaptansidhu11/LIMO-LOGS-releases/releases/download/v2.6.0-test/LIMO_LOGS_2.6.0-test.apk",
-  "notes": "Enhanced logo, green glass sign-in, monthly goal/expenses/PDF, backup replace"
+  "versionCode": 261,
+  "versionName": "2.6.1-test",
+  "apkUrl": "https://github.com/Kaptansidhu11/LIMO-LOGS-releases/releases/download/v2.6.1-test/LIMO_LOGS_2.6.1-test.apk",
+  "notes": "Crash fix for 2.6.0 sign-in logo"
 }
