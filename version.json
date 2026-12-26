@@ -1,6 +1,6 @@
 {
-  "versionCode": 230,
-  "versionName": "2.3.0",
-  "apkUrl": "https://github.com/Kaptansidhu11/LIMO-LOGS-releases/releases/download/v2.3.0/LIMO_LOGS_2.3.0.apk",
-  "notes": "Rental day both sides"
+  "versionCode": 250,
+  "versionName": "2.5.0-test",
+  "apkUrl": "https://github.com/Kaptansidhu11/LIMO-LOGS-releases/releases/download/v2.5.0-test/LIMO_LOGS_2.5.0-test.apk",
+  "notes": "Updater test + 407 auto-toll test toggle default off"
 }
