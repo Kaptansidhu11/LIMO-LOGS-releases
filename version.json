@@ -1,6 +1,6 @@
 {
-  "versionCode": 280,
-  "versionName": "2.8.0-test",
-  "apkUrl": "https://github.com/Kaptansidhu11/LIMO-LOGS-releases/releases/download/v2.8.0-test/LIMO_LOGS_2.8.0-test.apk",
-  "notes": "Exact mock layout"
+  "versionCode": 281,
+  "versionName": "2.8.1-test",
+  "apkUrl": "https://github.com/Kaptansidhu11/LIMO-LOGS-releases/releases/download/v2.8.1-test/LIMO_LOGS_2.8.1-test.apk",
+  "notes": "Sharp icons bars clipping"
 }
