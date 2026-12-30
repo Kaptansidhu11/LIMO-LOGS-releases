@@ -1,6 +1,1 @@
-{
-  "versionCode": 288,
-  "versionName": "2.8.8-test",
-  "apkUrl": "https://github.com/Kaptansidhu11/LIMO-LOGS-releases/releases/download/v2.8.8-test/LIMO_LOGS_2.8.8-test.apk",
-  "notes": "Net vs chip goal percent tiles"
-}
+{"versionCode":290,"versionName":"2.9.0-test","apkUrl":"https://github.com/Kaptansidhu11/LIMO-LOGS-releases/releases/download/v2.9.0-test/LIMO_LOGS_2.9.0-test.apk","notes":"Swipe months, cash/card split, compact Settings"}
